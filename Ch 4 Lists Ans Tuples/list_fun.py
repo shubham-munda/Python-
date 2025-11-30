@@ -1,0 +1,13 @@
+l1 = [12,2,41,68,13,3,11,1]
+l1.sort()
+print(l1)
+l1.reverse()
+print(l1)
+l1.append('Harry')
+print(l1)
+l1.insert(4,34)
+print(l1)
+l1.pop(4)
+print(l1)
+l1.remove('Harry')
+print(l1)
